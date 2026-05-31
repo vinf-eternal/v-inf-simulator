@@ -1,0 +1,7 @@
+include LICENSE
+include README.md
+graft v_inf_simulator
+global-exclude __pycache__ *.pyc
+prune build
+prune dist
+prune *.egg-info
